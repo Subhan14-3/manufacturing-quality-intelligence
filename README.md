@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-Database-336791)
-
+[![Data Validation](https://github.com/Subhan14-3/manufacturing-quality-intelligence/actions/workflows/data-validation.yml/badge.svg)](https://github.com/Subhan14-3/manufacturing-quality-intelligence/actions/workflows/data-validation.yml)
 ## Overview
 
 Manufacturing Quality Intelligence is an analytics project designed
