@@ -1,0 +1,4 @@
+Issue Type,Incidents,Units,Value_GBP,FOC_incidents,Kit_shortages,SLA_pct,Avg_response_min,Avg_resolution_min,Share_pct
+Missing,5197,12973,269556.50,398,1465,81.20,32.40,87.24,51.97
+Damaged,2940,7290,160983.75,277,0,81.94,33.32,88.29,29.40
+NCP,1863,4665,98805.00,196,0,57.76,32.06,109.59,18.63
