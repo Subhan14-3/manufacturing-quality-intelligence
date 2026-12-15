@@ -5,6 +5,13 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-Database-336791)
 [![Data Validation](https://github.com/Subhan14-3/manufacturing-quality-intelligence/actions/workflows/data-validation.yml/badge.svg)](https://github.com/Subhan14-3/manufacturing-quality-intelligence/actions/workflows/data-validation.yml)
+## Live Application
+
+[![Launch Dashboard](https://img.shields.io/badge/Launch%20Dashboard-Open%20Application-00B894?style=for-the-badge&logo=streamlit&logoColor=white)](https://mqi-insights.streamlit.app/)
+
+Explore 10,000 synthetic manufacturing incidents across seven
+interactive analytical dashboards, including component intelligence,
+root cause analysis, financial exposure and automated anomaly detection.
 ## Overview
 
 Manufacturing Quality Intelligence is an analytics project designed
